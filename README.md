@@ -31,6 +31,16 @@
 
 > Estes são os temas que quero desenvolver na minha jornada. Estou no início e vou registrar minha evolução por aqui.
 
+### 🧰 Ferramentas de aprendizado
+
+<p>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge">
+  <img alt="Claude Code" src="https://img.shields.io/badge/CLAUDE_CODE-D97757?style=for-the-badge&logo=claude&logoColor=white">
+</p>
+
+- **VS Code:** meu editor para escrever, organizar e depurar os códigos dos estudos.
+- **Claude Code:** apoio para tirar dúvidas, entender erros e revisar código enquanto pratico e desenvolvo minha autonomia.
+
 ### 📂 Próximos projetos
 
 | Projeto planejado | O que quero praticar | Status |
