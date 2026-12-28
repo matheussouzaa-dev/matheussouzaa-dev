@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá! Boas-vindas ao meu perfil 👋
 
-<!--
-**matheussouzadev-stack/matheussouzadev-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estou começando minha jornada em programação e este é meu espaço para registrar o aprendizado, praticar e compartilhar minha evolução.
 
-Here are some ideas to get you started:
+## 🌱 Meus próximos passos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Aprender os fundamentos da programação.
+- Entender como usar Git e GitHub no dia a dia.
+- Criar pequenos projetos e documentar o que aprendi.
+
+## 💻 O que vou compartilhar por aqui
+
+Exercícios, anotações de estudo e meus primeiros projetos, um passo de cada vez.
+
+---
+
+🚀 Perfil em construção, assim como meu aprendizado.
