@@ -40,11 +40,11 @@
 - **VS Code:** meu editor para escrever, organizar e depurar os códigos dos estudos.
 - **Claude Code:** apoio para tirar dúvidas, entender erros e revisar código enquanto pratico e desenvolvo minha autonomia.
 
-### 📂 Próximos projetos
+### 📂 Projetos
 
-| Projeto planejado | O que quero praticar | Status |
+| Projeto | O que quero praticar | Status |
 | :--- | :--- | :--- |
-| Exercícios de lógica em Python | Variáveis, condições, repetições e funções | 🗓️ Planejado |
+| [Exercícios de lógica em Python](https://github.com/matheussouzaa-dev/exercicios-python) | Variáveis, condições, repetições e funções | 🚧 Em andamento |
 | API de tarefas | Rotas, requisições HTTP e organização do código | 🗓️ Planejado |
 | Cadastro com banco de dados | SQL, validação e operações de cadastro, consulta, edição e exclusão | 🗓️ Planejado |
 
@@ -52,7 +52,7 @@
 
 - [x] Escolher minha linguagem principal de back-end: Python.
 - [ ] Estudar lógica e fundamentos de programação.
-- [ ] Praticar Git e GitHub com meus próprios exercícios.
+- [x] Praticar Git e GitHub com meus próprios exercícios.
 - [ ] Construir e documentar minha primeira API.
 - [ ] Integrar uma aplicação a um banco de dados.
 
